@@ -1,5 +1,7 @@
 # jia_zhi_ji_suan
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 强化学习**折扣回报（Discounted Return）**的数值验证脚本：假设智能体右侧是墙且不断向右移动（第一步获得 `+1`，此后每步撞墙获得 `-1`，折扣因子 $\gamma = 0.9$），通过累加 $10^7$ 项几何级数验证长期回报收敛到固定值。
 
 ## 内容说明
